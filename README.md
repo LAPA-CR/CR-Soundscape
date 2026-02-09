@@ -104,8 +104,8 @@ This is an **Open Science** project. We encourage collaboration with Biology, Ge
 
 ---
 
-### **Would you like me to:**
+<!-- ### **Would you like me to:**
 
 1. Generate a **Python script** using `scikit-maad` to calculate the **Acoustic Complexity Index (ACI)** from a WAV file?
 2. Create a **Data Collection Form** (template) that students can use in the field?
-3. Draft the README for the **"Voice Banking/Inclusion"** project?
+3. Draft the README for the **"Voice Banking/Inclusion"** project? -->
